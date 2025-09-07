@@ -1,0 +1,147 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #001f3f;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  padding: 40px 20px;
+  margin: 0;
+  min-block-size: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin-block-end: 30px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+p {
+  max-inline-size: 800px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-block-end: 40px;
+  white-space: pre-line;
+}
+
+.question {
+  max-inline-size: 800px;
+  inline-size: 100%;
+  margin-block-end: 40px;
+}
+
+.question label {
+  font-weight: 700;
+  display: block;
+  margin-block-end: 12px;
+  font-size: 1.1rem;
+}
+
+.rating {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.rating button {
+  flex: 1 1 30px;
+  max-inline-size: 40px;
+  block-size: 40px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rating button:hover,
+.rating button:focus {
+  transform: scale(1.1);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  outline: none;
+}
+
+.rating button.selected {
+  transform: scale(1.2);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+  outline: 2px solid white;
+}
+
+/* Cores dos botões de 0 a 10 */
+.rating button:nth-child(1)  { background-color: #c62828; }  /* 0 */
+.rating button:nth-child(2)  { background-color: #d32f2f; }  /* 1 */
+.rating button:nth-child(3)  { background-color: #e53935; }  /* 2 */
+.rating button:nth-child(4)  { background-color: #fb8c00; }  /* 3 */
+.rating button:nth-child(5)  { background-color: #fdd835; color: #000; }  /* 4 */
+.rating button:nth-child(6)  { background-color: #fbc02d; color: #000; }  /* 5 */
+.rating button:nth-child(7)  { background-color: #f9a825; }  /* 6 */
+.rating button:nth-child(8)  { background-color: #c0ca33; color: #000; }  /* 7 */
+.rating button:nth-child(9)  { background-color: #7cb342; }  /* 8 */
+.rating button:nth-child(10) { background-color: #43a047; }  /* 9 */
+.rating button:nth-child(11) { background-color: #2e7d32; }  /* 10 */
+
+textarea {
+  inline-size: 100%;
+  min-block-size: 100px;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  font-size: 1rem;
+  resize: vertical;
+  font-family: Arial, sans-serif;
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+textarea:focus {
+  outline: 2px solid #fbc02d;
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+#submit-btn {
+  background-color: #fbc02d;
+  color: #000;
+  font-weight: 700;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-block-start: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#submit-btn:hover,
+#submit-btn:focus {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  outline: none;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 10px;
+  }
+  .rating button {
+    max-inline-size: 30px;
+    block-size: 35px;
+    font-size: 0.9rem;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  p, .question label {
+    font-size: 1rem;
+  }
+  #submit-btn {
+    inline-size: 100%;
+    margin-block-start: 10px;
+  }
+}
